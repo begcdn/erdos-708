@@ -1,5 +1,7 @@
 # An asymptotic upper bound for the Erdős–Surányi function
 
+[Read the anonymous written proof and its complete Lean appendix (PDF).](Proof.pdf)
+
 **Claim submitted for review by [@begcdn](https://github.com/begcdn), with OpenAI Codex assistance.**
 
 For every real ε > 0 and all sufficiently large n, the following holds. Let A be any set of n distinct integers at least 2, and let I be any interval of max(A) consecutive positive integers. There exists a subset B of I with at most (2 + ε)n elements such that the product of A divides the product of B.
