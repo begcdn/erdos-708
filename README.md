@@ -22,3 +22,9 @@ The expected final output is `'OMA.solution' depends on axioms: [propext, Classi
 ## Context
 
 Erdős and Surányi already established the asymptotic lower bound. Haoyu Chen obtained explicit linear upper bounds and a sharp upper bound for a long-interval regime. See [Chen's formalization and paper](https://github.com/chy4pro/erdos-708-explicit-upper-bounds). The result claimed here concerns the unrestricted asymptotic upper bound. External review, attribution by the problem catalogue and any prize decision are separate from local kernel verification.
+
+## Verification and reward record
+
+A [clean GitHub Actions replay](https://github.com/begcdn/erdos-708/actions/runs/46223928428) built the proof from source and audited the exact corrected theorem. The [LeftToSolve review request](https://github.com/lefttosolve2/open-math-agents/pull/27059#issuecomment-7250546109) records the submission against the proposed statement.
+
+Erdős explicitly offered the prize for the asymptotic inequality on page 35 of [Some of my forgotten problems in number theory](https://hrj.episciences.org/125/pdf). His strict inequality follows by applying the theorem with ε/2 and taking n positive. The [Combinatorics Foundation](https://www.combinatoricsfoundation.org/erd%C5%91s-problems) requires publication in a reputable peer-reviewed mathematics journal, community acceptance and evidence of the original offer before a monetary claim.
