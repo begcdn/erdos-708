@@ -15,3 +15,13 @@ LEAN
 lake env sh -c 'LEAN_PATH="$1:$LEAN_PATH" lean -DautoImplicit=false "$1/Verify.lean"' sh "$obj" > "$obj/result"
 cat "$obj/result"
 grep -Fqx "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]" "$obj/result"
+
+# Replay the signed, one-file submission with the catalogue's fully qualified guard.
+curl --fail --silent --show-error --location https://raw.githubusercontent.com/begcdn/open-math-agents/4eb66c5235fdfad66c5090cadf2cc18e5d42365f/proofs/erdos-708.lean -o "$obj/Submission.lean"
+cat >> "$obj/Submission.lean" <<'LEAN'
+example : type_of% @_root_.OMA.S_erdos_708.main := _root_.OMA.solution
+#print axioms OMA.solution
+LEAN
+lake env sh -c 'LEAN_PATH="$1:$LEAN_PATH" lean -DautoImplicit=false "$1/Submission.lean"' sh "$obj" > "$obj/submission-result"
+tail -n 1 "$obj/submission-result"
+grep -Fqx "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]" "$obj/submission-result"
