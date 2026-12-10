@@ -45,7 +45,7 @@ theorem pool_moment (P : Finset ℕ) (prime : ∀ p ∈ P, Nat.Prime p) (X : ℕ
       apply mul_le_mul_of_nonneg_left _ (Nat.cast_nonneg X)
       calc
         _ ≤ ∏ p ∈ P, Real.exp (c/(p:ℝ)) := by
-          apply prod_le_prod (fun p _ => by positivity)
+          apply prod_le_prod₀ (fun p _ => by positivity)
           intro p _
           linarith [Real.add_one_le_exp (c/(p:ℝ))]
         _ = _ := by simp [←Real.exp_sum,reciprocal,div_eq_mul_inv,mul_sum]
