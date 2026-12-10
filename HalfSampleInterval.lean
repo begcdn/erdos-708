@@ -1,7 +1,11 @@
-import HalfSampleCertificate
-import DivisorIntervalTransfer
-import Mathlib.NumberTheory.ArithmeticFunction.Moebius
-import Mathlib.Algebra.BigOperators.Associated
+module
+
+public import HalfSampleCertificate
+public import DivisorIntervalTransfer
+public import Mathlib.NumberTheory.ArithmeticFunction.Moebius
+public import Mathlib.Algebra.BigOperators.Associated
+
+@[expose] public section
 
 namespace Erdos708.HalfSampleInterval
 

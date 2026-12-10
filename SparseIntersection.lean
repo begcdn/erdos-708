@@ -1,13 +1,17 @@
-import Mathlib.Data.Nat.Cast.Order.Field
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Tactic.Linarith
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.NumberTheory.Divisors
-import Mathlib.Data.Nat.Factorization.Basic
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
-import Mathlib.Data.Real.Basic
+module
+
+public import Mathlib.Data.Nat.Cast.Order.Field
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.NumberTheory.Divisors
+public import Mathlib.Data.Nat.Factorization.Basic
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
+public import Mathlib.Data.Real.Basic
+
+@[expose] public section
 
 namespace Erdos708.SparseIntersection
 open Finset

@@ -1,4 +1,8 @@
-import PrimeAugmentation
+module
+
+public import PrimeAugmentation
+
+@[expose] public section
 
 namespace Erdos708.LargePrimeExtension
 open Finset PrimeAugmentation

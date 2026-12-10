@@ -1,5 +1,9 @@
-import SparseIntersection
-import OversizedPartner
+module
+
+public import SparseIntersection
+public import OversizedPartner
+
+@[expose] public section
 
 namespace Erdos708.ControllingPair
 open Finset SparseIntersection OversizedPartner

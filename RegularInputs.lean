@@ -1,4 +1,8 @@
-import BinResidual
+module
+
+public import BinResidual
+
+@[expose] public section
 
 namespace Erdos708.RegularInputs
 open Finset RoughRows ControllingPair ClassWitness OversizedPartner SparsePairTransfer DenseVariance

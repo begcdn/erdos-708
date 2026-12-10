@@ -1,5 +1,9 @@
-import LowSmooth
-import RareClass
+module
+
+public import LowSmooth
+public import RareClass
+
+@[expose] public section
 
 namespace Erdos708.BinResidual
 open Finset RoughRows SparsePairTransfer HalfSample OversizedPartner ClassWitness ControllingPair

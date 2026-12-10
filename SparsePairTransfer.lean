@@ -1,11 +1,15 @@
-import Mathlib.MeasureTheory.Integral.Bochner.Set
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import Mathlib.Data.Nat.Cast.Order.Field
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Tactic.Ring
-import DivisorIntervalTransfer
-import HalfSampleHinge
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.Data.Nat.Cast.Order.Field
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Tactic.Ring
+public import DivisorIntervalTransfer
+public import HalfSampleHinge
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+
+@[expose] public section
 
 namespace Erdos708.SparsePairTransfer
 open DivisorIntervalTransfer HalfSample Finset

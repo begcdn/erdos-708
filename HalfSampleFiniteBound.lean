@@ -1,10 +1,14 @@
-import Mathlib.Data.Nat.Totient
-import Mathlib.Data.Nat.Squarefree
-import Mathlib.Data.Nat.GCD.BigOperators
-import PeriodicDivisorTransfer
-import HalfSampleInterval
-import HalfCertificateCoefficients
-import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
+module
+
+public import Mathlib.Data.Nat.Totient
+public import Mathlib.Data.Nat.Squarefree
+public import Mathlib.Data.Nat.GCD.BigOperators
+public import PeriodicDivisorTransfer
+public import HalfSampleInterval
+public import HalfCertificateCoefficients
+public import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
+
+@[expose] public section
 
 namespace Erdos708.HalfSampleFiniteBound
 

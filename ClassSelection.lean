@@ -1,4 +1,8 @@
-import RoughCompanions
+module
+
+public import RoughCompanions
+
+@[expose] public section
 
 namespace Erdos708.ClassSelection
 open Finset RoughCompanions ClassWitness ControllingPair OversizedPartner SparsePairTransfer

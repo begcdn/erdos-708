@@ -1,4 +1,8 @@
-import HalfSampleRows
+module
+
+public import HalfSampleRows
+
+@[expose] public section
 
 namespace Erdos708.HalfSampleCertificate
 

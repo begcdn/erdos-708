@@ -1,4 +1,8 @@
-import SmoothRows
+module
+
+public import SmoothRows
+
+@[expose] public section
 
 namespace Erdos708.ClassBudget
 open Finset HalfSample SparsePairTransfer ConditionalRows

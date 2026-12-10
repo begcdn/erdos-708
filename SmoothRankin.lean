@@ -1,5 +1,9 @@
-import SmoothBandExpansion
-import Mathlib.NumberTheory.EulerProduct.Basic
+module
+
+public import SmoothBandExpansion
+public import Mathlib.NumberTheory.EulerProduct.Basic
+
+@[expose] public section
 
 namespace Erdos708.SmoothRankin
 open Finset DivisorIntervalTransfer SparsePairTransfer

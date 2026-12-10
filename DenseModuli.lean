@@ -1,6 +1,10 @@
-import HalfSampleFiniteBound
-import SparsePairTransfer
-import Mathlib.NumberTheory.SumPrimeReciprocals
+module
+
+public import HalfSampleFiniteBound
+public import SparsePairTransfer
+public import Mathlib.NumberTheory.SumPrimeReciprocals
+
+@[expose] public section
 
 namespace Erdos708.DenseModuli
 open Finset HalfSampleFiniteBound SparsePairTransfer

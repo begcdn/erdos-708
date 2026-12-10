@@ -1,4 +1,8 @@
-import SparsePairTransfer
+module
+
+public import SparsePairTransfer
+
+@[expose] public section
 
 namespace Erdos708.ConditionalRows
 open Finset SparsePairTransfer DivisorIntervalTransfer

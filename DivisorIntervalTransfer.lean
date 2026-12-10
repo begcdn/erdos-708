@@ -1,7 +1,11 @@
-import Mathlib.Data.Nat.Factorization.Basic
-import Mathlib.Data.Nat.ModEq
-import Mathlib.Data.Real.Basic
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Data.Nat.Factorization.Basic
+public import Mathlib.Data.Nat.ModEq
+public import Mathlib.Data.Real.Basic
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 namespace Erdos708.DivisorIntervalTransfer
 

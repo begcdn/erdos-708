@@ -1,5 +1,9 @@
-import BandSource
-import DenseComparison
+module
+
+public import BandSource
+public import DenseComparison
+
+@[expose] public section
 
 namespace Erdos708.SparseDualPrice
 open Finset OversizedPartner DenseVariance SparsePairTransfer DivisorIntervalTransfer HalfSample

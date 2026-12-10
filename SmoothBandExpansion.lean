@@ -1,4 +1,8 @@
-import SmoothBandModel
+module
+
+public import SmoothBandModel
+
+@[expose] public section
 
 namespace Erdos708.SmoothBandExpansion
 open SmoothBandModel SmoothBandSieve Finset

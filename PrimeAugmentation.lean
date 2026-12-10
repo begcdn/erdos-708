@@ -1,6 +1,10 @@
-import Mathlib.Data.Finset.Max
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import OversizedPartner
+module
+
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import OversizedPartner
+
+@[expose] public section
 
 namespace Erdos708.PrimeAugmentation
 open Finset

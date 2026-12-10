@@ -1,4 +1,8 @@
-import AsymptoticCover
+module
+
+public import AsymptoticCover
+
+@[expose] public section
 
 namespace Erdos708.PrizeStatement
 open Finset Filter

@@ -1,5 +1,9 @@
-import HalfRowCoefficients
-import HalfSampleCertificate
+module
+
+public import HalfRowCoefficients
+public import HalfSampleCertificate
+
+@[expose] public section
 
 namespace Erdos708.HalfCertificateCoefficients
 

@@ -1,4 +1,8 @@
-import LowClassBound
+module
+
+public import LowClassBound
+
+@[expose] public section
 
 namespace Erdos708.ClassSum
 open Finset HalfSample RoughRows OversizedPartner SparsePairTransfer DenseVariance SmoothClassError

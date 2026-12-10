@@ -1,5 +1,9 @@
-import CoverDuality
-import DenseVariance
+module
+
+public import CoverDuality
+public import DenseVariance
+
+@[expose] public section
 
 namespace Erdos708.DenseWeakPrices
 open Finset DivisorIntervalTransfer OversizedPartner SparsePairTransfer DenseVariance HalfSample

@@ -1,5 +1,9 @@
-import SmoothRows
-import PrimeReciprocalBound
+module
+
+public import SmoothRows
+public import PrimeReciprocalBound
+
+@[expose] public section
 
 namespace Erdos708.ConditionalRank
 open Finset SmoothRows SmoothClassError ConditionalRows WitnessRank PrimeReciprocalBound

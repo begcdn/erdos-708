@@ -1,6 +1,10 @@
-import ClassSingleton
-import ThinClass
-import DensePowerTail
+module
+
+public import ClassSingleton
+public import ThinClass
+public import DensePowerTail
+
+@[expose] public section
 
 namespace Erdos708.RoughRows
 open Finset OversizedPartner SparsePairTransfer ClassSingleton ConditionalRows

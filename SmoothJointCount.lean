@@ -1,5 +1,9 @@
-import SmoothJoint
-import SmoothClassError
+module
+
+public import SmoothJoint
+public import SmoothClassError
+
+@[expose] public section
 
 namespace Erdos708.SmoothJointCount
 open Finset SmoothJoint SmoothClassError SmoothRankin SmoothBandModel SmoothBandSieve DivisorIntervalTransfer SparsePairTransfer

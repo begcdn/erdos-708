@@ -1,4 +1,8 @@
-import HalfDivisorSieve
+module
+
+public import HalfDivisorSieve
+
+@[expose] public section
 
 namespace Erdos708.HalfSieveCoefficients
 

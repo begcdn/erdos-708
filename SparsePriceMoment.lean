@@ -1,6 +1,10 @@
-import ComplexityTail
-import DenseFlatten
-import Mathlib.Analysis.Convex.Jensen
+module
+
+public import ComplexityTail
+public import DenseFlatten
+public import Mathlib.Analysis.Convex.Jensen
+
+@[expose] public section
 
 namespace Erdos708.SparsePriceMoment
 open Finset DenseFlatten DenseVariance OversizedPartner SparsePairTransfer DivisorIntervalTransfer

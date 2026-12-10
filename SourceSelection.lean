@@ -1,5 +1,9 @@
-import OrderedRows
-import Saturation
+module
+
+public import OrderedRows
+public import Saturation
+
+@[expose] public section
 
 namespace Erdos708.SourceSelection
 open Finset OversizedPartner ControllingPair SparsePairTransfer SparseIntersection HalfSample

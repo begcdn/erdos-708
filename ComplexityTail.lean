@@ -1,7 +1,11 @@
-import Saturation
-import WitnessRank
-import Mathlib.NumberTheory.ArithmeticFunction.Misc
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
+module
+
+public import Saturation
+public import WitnessRank
+public import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+
+@[expose] public section
 
 namespace Erdos708.ComplexityTail
 open Finset WitnessRank SparsePairTransfer OversizedPartner ArithmeticFunction

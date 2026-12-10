@@ -1,6 +1,10 @@
-import ClassSum
-import RegularInputs
-import SparseDualPrice
+module
+
+public import ClassSum
+public import RegularInputs
+public import SparseDualPrice
+
+@[expose] public section
 
 namespace Erdos708.SlowParameters
 open Finset

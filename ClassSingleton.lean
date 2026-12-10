@@ -1,4 +1,8 @@
-import SmoothRows
+module
+
+public import SmoothRows
+
+@[expose] public section
 
 namespace Erdos708.ClassSingleton
 open Finset SmoothRows SmoothClassError ConditionalRows SparsePairTransfer

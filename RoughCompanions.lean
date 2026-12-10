@@ -1,4 +1,8 @@
-import ClassWitness
+module
+
+public import ClassWitness
+
+@[expose] public section
 
 namespace Erdos708.RoughCompanions
 open Finset SparsePairTransfer OversizedPartner SmoothRankin

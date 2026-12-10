@@ -1,5 +1,9 @@
-import ClippingTransfer
-import ControllingPair
+module
+
+public import ClippingTransfer
+public import ControllingPair
+
+@[expose] public section
 
 namespace Erdos708.OrderedRows
 open Finset HalfSample SparsePairTransfer OversizedPartner DivisorIntervalTransfer

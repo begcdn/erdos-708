@@ -1,6 +1,10 @@
-import SmoothJointCount
-import DenseFlatten
-import Mathlib.Analysis.Complex.ExponentialBounds
+module
+
+public import SmoothJointCount
+public import DenseFlatten
+public import Mathlib.Analysis.Complex.ExponentialBounds
+
+@[expose] public section
 
 namespace Erdos708.SmoothProfile
 open Finset SmoothJointCount SmoothJoint SmoothClassError SmoothRankin SmoothBandModel

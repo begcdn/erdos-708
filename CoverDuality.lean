@@ -1,7 +1,11 @@
-import ClippingTransfer
-import Saturation
-import Mathlib.Topology.Sion
-import Mathlib.Analysis.Convex.Quasiconvex
+module
+
+public import ClippingTransfer
+public import Saturation
+public import Mathlib.Topology.Sion
+public import Mathlib.Analysis.Convex.Quasiconvex
+
+@[expose] public section
 
 namespace Erdos708.CoverDuality
 open Finset HalfSample OversizedPartner

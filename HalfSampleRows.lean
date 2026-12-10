@@ -1,5 +1,9 @@
-import HalfSampleHinge
-import HalfDivisorSieve
+module
+
+public import HalfSampleHinge
+public import HalfDivisorSieve
+
+@[expose] public section
 
 namespace Erdos708.HalfSampleRows
 

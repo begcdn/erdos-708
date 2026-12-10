@@ -1,4 +1,8 @@
-import SmoothRankin
+module
+
+public import SmoothRankin
+
+@[expose] public section
 
 namespace Erdos708.SmoothClassError
 open Finset

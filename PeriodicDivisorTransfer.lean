@@ -1,6 +1,10 @@
-import DivisorIntervalTransfer
-import Mathlib.Tactic.Ring
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import DivisorIntervalTransfer
+public import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+
+@[expose] public section
 
 namespace Erdos708.PeriodicDivisorTransfer
 

@@ -1,4 +1,8 @@
-import BinResidual
+module
+
+public import BinResidual
+
+@[expose] public section
 
 namespace Erdos708.LowClassBound
 open Finset SparsePairTransfer OversizedPartner HalfSample RoughRows SmoothRows SmoothClassError

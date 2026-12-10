@@ -1,6 +1,10 @@
-import SparsePairTransfer
-import Mathlib.Data.Nat.Choose.Sum
-import Mathlib.Tactic
+module
+
+public import SparsePairTransfer
+public import Mathlib.Data.Nat.Choose.Sum
+public import Mathlib.Tactic
+
+@[expose] public section
 
 namespace Erdos708.SmoothBandSieve
 open Finset
