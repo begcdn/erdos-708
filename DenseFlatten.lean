@@ -1,5 +1,9 @@
-import DenseWeakPrices
-import DensePowerTail
+module
+
+public import DenseWeakPrices
+public import DensePowerTail
+
+@[expose] public section
 
 namespace Erdos708.DenseFlatten
 open Finset DenseVariance DenseWeakPrices DensePowerTail DivisorIntervalTransfer SparsePairTransfer OversizedPartner HalfSample

@@ -1,6 +1,10 @@
-import ComplexityTail
-import PrimeReciprocalBound
-import Mathlib.Analysis.Complex.ExponentialBounds
+module
+
+public import ComplexityTail
+public import PrimeReciprocalBound
+public import Mathlib.Analysis.Complex.ExponentialBounds
+
+@[expose] public section
 
 namespace Erdos708.SparseCutoffs
 open Finset ComplexityTail PrimeReciprocalBound WitnessRank OversizedPartner SparsePairTransfer

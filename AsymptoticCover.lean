@@ -1,5 +1,9 @@
-import SlowComparison
-import DenseIntegralCover
+module
+
+public import SlowComparison
+public import DenseIntegralCover
+
+@[expose] public section
 
 namespace Erdos708.AsymptoticCover
 open Finset Filter OversizedPartner HalfSample DivisorIntervalTransfer SparsePairTransfer

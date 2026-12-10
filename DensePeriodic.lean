@@ -1,6 +1,10 @@
-import DenseModuli
-import DenseVariance
-import Mathlib.Data.Finset.Sort
+module
+
+public import DenseModuli
+public import DenseVariance
+public import Mathlib.Data.Finset.Sort
+
+@[expose] public section
 
 namespace Erdos708.DensePeriodic
 open Finset HalfSampleFiniteBound HalfSampleInterval HalfDivisorSieve HalfSampleRows

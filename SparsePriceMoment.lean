@@ -1,6 +1,10 @@
-import ComplexityTail
-import DenseFlatten
-import Mathlib.Analysis.Convex.Jensen
+module
+
+public import ComplexityTail
+public import DenseFlatten
+public import Mathlib.Analysis.Convex.Jensen
+
+@[expose] public section
 
 namespace Erdos708.SparsePriceMoment
 open Finset DenseFlatten DenseVariance OversizedPartner SparsePairTransfer DivisorIntervalTransfer
@@ -102,7 +106,7 @@ private theorem dominated (P : Finset ℕ) (z : ℕ → ℝ) (n : ℕ) (hz : ∀
   have lin : price P z n/4 = ∑ p ∈ P, (n.factorization p:ℝ)*(z p/4) := by
     simp only [price,sum_div]; apply sum_congr rfl; intro p _; ring
   rw [lin,Real.exp_sum]
-  apply prod_le_prod (fun _ _ => (Real.exp_pos _).le)
+  apply prod_le_prod₀ (fun _ _ => (Real.exp_pos _).le)
   intro p pm
   rw [Real.exp_nat_mul]
   apply pow_le_pow_left₀ (Real.exp_pos _).le

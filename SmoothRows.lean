@@ -1,5 +1,9 @@
-import SmoothProfile
-import ConditionalRows
+module
+
+public import SmoothProfile
+public import ConditionalRows
+
+@[expose] public section
 
 namespace Erdos708.SmoothRows
 open Finset SmoothClassError SmoothRankin ConditionalRows SparsePairTransfer

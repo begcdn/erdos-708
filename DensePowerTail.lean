@@ -1,4 +1,8 @@
-import DenseVariance
+module
+
+public import DenseVariance
+
+@[expose] public section
 
 namespace Erdos708.DensePowerTail
 open Finset DivisorIntervalTransfer SparsePairTransfer DenseVariance

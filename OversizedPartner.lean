@@ -1,6 +1,10 @@
-import Mathlib.NumberTheory.Harmonic.Bounds
-import SparsePairTransfer
-import Mathlib.Algebra.Order.Chebyshev
+module
+
+public import Mathlib.NumberTheory.Harmonic.Bounds
+public import SparsePairTransfer
+public import Mathlib.Algebra.Order.Chebyshev
+
+@[expose] public section
 
 namespace Erdos708.OversizedPartner
 open Finset SparsePairTransfer DivisorIntervalTransfer

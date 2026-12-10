@@ -1,6 +1,10 @@
-import DensePeriodic
-import DensePowerTail
-import DenseWeakPrices
+module
+
+public import DensePeriodic
+public import DensePowerTail
+public import DenseWeakPrices
+
+@[expose] public section
 
 namespace Erdos708.DenseStrong
 open Finset DensePeriodic DensePowerTail DenseVariance DenseWeakPrices HalfSample DivisorIntervalTransfer

@@ -1,4 +1,8 @@
-import ConditionalRank
+module
+
+public import ConditionalRank
+
+@[expose] public section
 
 namespace Erdos708.ClassWitness
 open Finset SmoothRows SmoothClassError ConditionalRows ConditionalRank SparsePairTransfer

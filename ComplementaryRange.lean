@@ -1,5 +1,9 @@
-import SparseComparison
-import CoverDuality
+module
+
+public import SparseComparison
+public import CoverDuality
+
+@[expose] public section
 
 namespace Erdos708.ComplementaryRange
 open Finset HalfSample OversizedPartner ComplexityTail SparseCutoffs SparseComparison DivisorIntervalTransfer

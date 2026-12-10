@@ -1,4 +1,8 @@
-import SmoothBandExpansion
+module
+
+public import SmoothBandExpansion
+
+@[expose] public section
 
 namespace Erdos708.SmoothJoint
 open Finset DivisorIntervalTransfer SparsePairTransfer SmoothBandExpansion SmoothBandModel SmoothBandSieve

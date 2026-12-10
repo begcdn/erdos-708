@@ -1,6 +1,10 @@
-import BandCosts
-import SparsePriceMoment
-import RareClass
+module
+
+public import BandCosts
+public import SparsePriceMoment
+public import RareClass
+
+@[expose] public section
 
 namespace Erdos708.BandSource
 open Finset SparsePairTransfer ClassWitness ControllingPair OversizedPartner

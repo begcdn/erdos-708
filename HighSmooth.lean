@@ -1,5 +1,9 @@
-import BandSource
-import RoughRows
+module
+
+public import BandSource
+public import RoughRows
+
+@[expose] public section
 
 namespace Erdos708.HighSmooth
 open Finset HalfSample OversizedPartner SmoothClassError ClassWitness DenseVariance

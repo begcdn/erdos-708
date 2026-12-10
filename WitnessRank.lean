@@ -1,6 +1,10 @@
-import ControllingPair
-import Mathlib.Data.Sym.Card
-import Mathlib.NumberTheory.Harmonic.Bounds
+module
+
+public import ControllingPair
+public import Mathlib.Data.Sym.Card
+public import Mathlib.NumberTheory.Harmonic.Bounds
+
+@[expose] public section
 
 namespace Erdos708.WitnessRank
 open Finset ControllingPair OversizedPartner SparsePairTransfer

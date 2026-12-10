@@ -1,5 +1,9 @@
-import DenseComparison
-import IntegralCover
+module
+
+public import DenseComparison
+public import IntegralCover
+
+@[expose] public section
 
 namespace Erdos708.DenseIntegralCover
 open Finset OversizedPartner DivisorIntervalTransfer HalfSample WitnessRank CoverDuality DenseComparison

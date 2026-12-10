@@ -1,6 +1,10 @@
-import HalfSampleFiniteBound
-import SparsePairTransfer
-import Mathlib.NumberTheory.SumPrimeReciprocals
+module
+
+public import HalfSampleFiniteBound
+public import SparsePairTransfer
+public import Mathlib.NumberTheory.SumPrimeReciprocals
+
+@[expose] public section
 
 namespace Erdos708.DenseModuli
 open Finset HalfSampleFiniteBound SparsePairTransfer
@@ -61,7 +65,7 @@ theorem thin_moduli (M ε : ℝ) (ep : 0 < ε) :
     apply eqn.le.trans
     calc
       _ ≤ ∏ p ∈ A, Real.exp (-(1/(p:ℝ))) := by
-        apply prod_le_prod (fun p h => sub_nonneg.mpr ((div_le_one (by exact_mod_cast (ap p h).pos)).mpr
+        apply prod_le_prod₀ (fun p h => sub_nonneg.mpr ((div_le_one (by exact_mod_cast (ap p h).pos)).mpr
           (by exact_mod_cast (ap p h).one_le)))
         intro p _
         linarith only [Real.add_one_le_exp (-(1/(p:ℝ)))]

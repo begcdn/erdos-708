@@ -1,0 +1,120 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# DRAFT for begcdn's review (palomar-port PR). Every field marked PENDING is begcdn's to
+# confirm or finalize before the snapshot is submitted to Palomar.
+version: "v0.4"
+
+project:
+  name: "Erdős Problem 708: the asymptotic upper bound g(n) ≤ (2 + o(1)) n"
+  description: >-
+    A Lean proof that the Erdős–Surányi function satisfies g(n) ≤ (2 + ε) n for every
+    ε > 0 and all sufficiently large n, answering the asymptotic question of Erdős
+    Problem 708. Here g(n) is the least k such that, for every n-element set A of
+    integers at least 2 and every block I of max(A) consecutive positive integers,
+    some B ⊆ I with |B| ≤ k has ∏A dividing ∏B. The compared theorem is
+    erdos_708 of google-deepmind/formal-conjectures#8104, copied verbatim into
+    Challenge.lean. The stronger bound g(n) ≤ 2n for every n is not addressed.
+  authors:
+    - "begcdn"   # PENDING: begcdn's confirmation of the name / credit line to publish
+  license: "PENDING"   # PENDING: begcdn's choice; must match a LICENSE file at the repository root (bb2a4ae9 has none)
+  responsible_maintainers:
+    - "begcdn"   # PENDING
+
+classification:
+  arxiv: ["math.NT", "math.CO"]
+  msc2020: ["11A05", "11N25", "11B75"]
+
+sources:
+  - title: "Erdős Problem #708"
+    authors: ["Thomas F. Bloom"]
+    id: "https://www.erdosproblems.com/708"
+    type: "web page"
+    relationship: "formalizes"
+    note: "The asymptotic question g(n) ≤ (2 + o(1)) n is formalized and proved."
+  - title: "An asymptotic upper bound for the Erdős–Surányi function (Lean proof and written proof)"
+    authors: ["begcdn"]   # PENDING
+    id: "https://github.com/begcdn/erdos-708/tree/bb2a4ae9851a5fb7dca7388cc872395f7dbbe42f"
+    type: "formalization"
+    relationship: "adapts"
+    note: >-
+      This project contains all 74 Lean files of bb2a4ae9 with unchanged mathematics.
+      The only changes are a mechanical port to the Lean module system (module header,
+      public import, @[expose] public section) and the Lean/Mathlib v4.35.0 update recorded
+      in port.diff, plus Challenge.lean, Solution.lean (statement bridge) and this metadata.
+    license: "none stated at bb2a4ae9"   # PENDING
+    author_endorsement: "participated"   # PENDING: begcdn to confirm
+  - title: "Formal Conjectures: ErdosProblems/708.lean (PR #8104)"
+    authors: ["The Formal Conjectures Authors"]
+    contributors:
+      - name: "pathscale"
+        role: "author of PR #8104"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/6933d7724cac36e49cf9d49e8863f6652ed52c00/FormalConjectures/ErdosProblems/708.lean"
+    type: "formalization"
+    relationship: "background"
+    note: "Statement source for Challenge.lean (attributes removed). PR open at the time of preparation."
+    license: "Apache-2.0"
+
+related_formalizations:
+  - id: "https://github.com/lefttosolve2/open-math-agents/pull/61290"
+    relationship: "other"
+    note: "begcdn's one-file submission of the same proof to the LeftToSolve catalogue."
+
+status:
+  scope: >-
+    erdos_708 is proved exactly as stated in formal-conjectures#8104: for every real ε > 0,
+    eventually (g n : ℝ) ≤ (2 + ε) n, with g n = sInf {k | HasCoveringSize n k}. The proof
+    exhibits an explicit k ≤ (2 + ε) n with HasCoveringSize n k (Solution.erdos_708_witness),
+    so the bound does not rely on the value of sInf ∅. Not formalized: g(n) ≤ 2n for every n,
+    and the lower bound g(n) ≥ (2 − o(1)) n.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: []   # PENDING: begcdn to name the models, if they wish
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        begcdn's README at bb2a4ae9: "Claim submitted for review by @begcdn, with OpenAI
+        Codex assistance." Further detail PENDING from begcdn.
+      cost:
+        wall_time: "not tracked"   # PENDING
+        spend_usd: "not tracked"   # PENDING
+        hardware: "not tracked"    # PENDING
+      prompting_notes: "n/a"   # PENDING
+    - method: "agent"
+      models: ["Claude Opus 5.5"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Packaging only: module-system port, Lean/Mathlib v4.35.0 update, the bridge in
+        Solution.lean, and this metadata draft. No change to the mathematics.
+      cost:
+        wall_time: "a few hours"
+        spend_usd: "subscription-based"
+        hardware: "local machine"
+      prompting_notes: "n/a"
+  spend_usd: "not tracked"
+  notes: "PENDING: begcdn to describe the human and automation workflow of the original proof."
+
+fidelity:
+  divergences: "none known"
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "none"
+  notes: >-
+    No human review of the proof is claimed. The statement was reviewed and approved in
+    formal-conjectures#8104 (bocowgill, 2026-11-23). The packager rebuilt bb2a4ae9 from
+    source, checked the axioms and ran leanchecker on every module (AI-assisted, Claude Code).
+
+alignment:
+  namespace: "Erdos708"
+  statements:
+    - source: "Erdős Problem 708, asymptotic question"
+      lean: "Erdos708.erdos_708"
+      module: "Solution"
+      status: "proved"
+      note: "Statement copied verbatim from formal-conjectures#8104; proved from Erdos708.PrizeStatement.main."
+
+acknowledgements: "Lean and Mathlib; the Formal Conjectures project for the statement."

@@ -1,5 +1,9 @@
-import WitnessRank
-import Mathlib.NumberTheory.Chebyshev
+module
+
+public import WitnessRank
+public import Mathlib.NumberTheory.Chebyshev
+
+@[expose] public section
 
 namespace Erdos708.RoundingPrimeCount
 open Finset WitnessRank

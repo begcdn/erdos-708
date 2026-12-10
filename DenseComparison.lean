@@ -1,5 +1,9 @@
-import DenseStrong
-import DenseFlatten
+module
+
+public import DenseStrong
+public import DenseFlatten
+
+@[expose] public section
 
 namespace Erdos708.DenseComparison
 open Finset DenseStrong DenseFlatten DenseVariance DenseWeakPrices DivisorIntervalTransfer HalfSample

@@ -1,4 +1,8 @@
-import SlowParameters
+module
+
+public import SlowParameters
+
+@[expose] public section
 
 namespace Erdos708.SlowComparison
 open Finset Filter OversizedPartner HalfSample SparsePairTransfer DenseVariance RoughRows BandSchedule

@@ -1,5 +1,9 @@
-import SourceSelection
-import SparseCutoffs
+module
+
+public import SourceSelection
+public import SparseCutoffs
+
+@[expose] public section
 
 namespace Erdos708.SparseComparison
 open Finset HalfSample OversizedPartner ControllingPair SourceSelection ComplexityTail

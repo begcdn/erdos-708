@@ -1,5 +1,9 @@
-import SmoothBandSieve
-import Mathlib.Data.Nat.Choose.Bounds
+module
+
+public import SmoothBandSieve
+public import Mathlib.Data.Nat.Choose.Bounds
+
+@[expose] public section
 
 namespace Erdos708.SmoothBandModel
 open SmoothBandSieve

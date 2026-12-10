@@ -1,5 +1,9 @@
-import SmoothBandExpansion
-import Mathlib.NumberTheory.EulerProduct.Basic
+module
+
+public import SmoothBandExpansion
+public import Mathlib.NumberTheory.EulerProduct.Basic
+
+@[expose] public section
 
 namespace Erdos708.SmoothRankin
 open Finset DivisorIntervalTransfer SparsePairTransfer
@@ -90,7 +94,7 @@ theorem euler_moment (P : Finset ℕ) (Y : ℕ) (yp : 0<Y)
     apply sub_nonneg.mpr ((div_le_one pp).mpr (ep.trans _))
     apply (div_le_iff₀ (by linarith : 0 < 1-t*Real.log p)).mpr
     nlinarith [mul_le_mul_of_nonneg_right two (show 0≤1-t*Real.log p by linarith)]
-  apply (prod_le_prod nn est).trans
+  apply (prod_le_prod₀ nn est).trans
   rw [←Real.exp_sum,Real.exp_le_exp]
   have eqn : ∑ p ∈ P, 8*(t*Real.log p)/p = (8*t)*∑ p ∈ P, Real.log p/p := by
     rw [mul_sum]; apply sum_congr rfl; intro p _; ring

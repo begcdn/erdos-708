@@ -1,4 +1,8 @@
-import OversizedPartner
+module
+
+public import OversizedPartner
+
+@[expose] public section
 
 namespace Erdos708.ClippingTransfer
 open Finset DivisorIntervalTransfer OversizedPartner

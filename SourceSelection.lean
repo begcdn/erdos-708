@@ -1,5 +1,9 @@
-import OrderedRows
-import Saturation
+module
+
+public import OrderedRows
+public import Saturation
+
+@[expose] public section
 
 namespace Erdos708.SourceSelection
 open Finset OversizedPartner ControllingPair SparsePairTransfer SparseIntersection HalfSample
@@ -21,7 +25,7 @@ noncomputable def partners (P : Finset ℕ) (z : ℕ → ℝ) (s X : ℕ) (ε η
   (range Q).filter fun i => i ∈ pivots P z X ε ∧ Q ∈ pivots P z X ε ∧
     Q ∉ denseRows P z s X ε η ∧ i.minFac.Coprime Q.minFac ∧ Q*i*i ≤ X ∧ 64 ≤ i ∧ 1 ≤ η*i
 
-noncomputable def denseLabels (R G A : Finset ℕ) := by
+noncomputable def denseLabels (R G A : Finset ℕ) : Finset ℕ := by
   classical
   exact A.filter fun k => ∃ Q ∈ R, ∃ g ∈ G, Q ∣ k+1 ∧ g ∣ k+1 ∧ Q.Coprime g
 

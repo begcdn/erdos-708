@@ -1,4 +1,8 @@
-import HighSmooth
+module
+
+public import HighSmooth
+
+@[expose] public section
 
 namespace Erdos708.LowSmooth
 open Finset RoughRows ClassBudget OversizedPartner HalfSample SparsePairTransfer SmoothClassError

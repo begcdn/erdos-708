@@ -1,5 +1,9 @@
-import ClassSelection
-import ClassBudget
+module
+
+public import ClassSelection
+public import ClassBudget
+
+@[expose] public section
 
 namespace Erdos708.ThinClass
 open Finset RoughCompanions ClassWitness ClassBudget OversizedPartner SparsePairTransfer ConditionalRows

@@ -1,6 +1,10 @@
-import BandSchedule
-import ClassWitness
-import ThinClass
+module
+
+public import BandSchedule
+public import ClassWitness
+public import ThinClass
+
+@[expose] public section
 
 namespace Erdos708.BandCosts
 open Finset SparsePairTransfer ClassWitness ControllingPair

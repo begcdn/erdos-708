@@ -1,6 +1,10 @@
-import Mathlib.LinearAlgebra.Dimension.Constructions
-import Mathlib.LinearAlgebra.Dimension.Finite
-import PrimeAugmentation
+module
+
+public import Mathlib.LinearAlgebra.Dimension.Constructions
+public import Mathlib.LinearAlgebra.Dimension.Finite
+public import PrimeAugmentation
+
+@[expose] public section
 
 namespace Erdos708.FractionalRounding
 open Finset

@@ -1,4 +1,8 @@
-import ClassWitness
+module
+
+public import ClassWitness
+
+@[expose] public section
 
 namespace Erdos708.RareClass
 open Finset ClassWitness SmoothRows SmoothClassError ConditionalRows WitnessRank SparsePairTransfer

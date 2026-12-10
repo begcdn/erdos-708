@@ -1,5 +1,9 @@
-import HalfSampleRows
-import HalfSieveCoefficients
+module
+
+public import HalfSampleRows
+public import HalfSieveCoefficients
+
+@[expose] public section
 
 namespace Erdos708.HalfRowCoefficients
 

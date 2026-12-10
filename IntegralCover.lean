@@ -1,7 +1,11 @@
-import FractionalRounding
-import LargePrimeExtension
-import ComplementaryRange
-import RoundingPrimeCount
+module
+
+public import FractionalRounding
+public import LargePrimeExtension
+public import ComplementaryRange
+public import RoundingPrimeCount
+
+@[expose] public section
 
 namespace Erdos708.IntegralCover
 open Finset WitnessRank FractionalRounding LargePrimeExtension
